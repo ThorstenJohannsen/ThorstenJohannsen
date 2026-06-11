@@ -2,7 +2,7 @@
 
 ## Junior SAP Consultant | Junior ABAP Cloud Developer
 
-After many years as a Business Analyst, I deliberately specialized in modern SAP application development with a focus on ABAP Cloud.
+Business Analyst with more than 15 years of experience, now specialized in modern SAP application development with a focus on ABAP Cloud.
 
 ## Core Competencies
 
@@ -14,7 +14,7 @@ After many years as a Business Analyst, I deliberately specialized in modern SAP
 
 ## About this Profile
 
-The repositories on this profile document practical projects created during my SAP education. They demonstrate my work with modern SAP development technologies and my commitment to continuously expanding my technical expertise.
+The repositories on this profile showcase practical SAP projects developed during my ABAP Cloud education. They demonstrate my experience with RAP, CDS Views and object-oriented ABAP and reflect my commitment to continuously expanding my SAP development skills.
 
 ## Certifications
 
