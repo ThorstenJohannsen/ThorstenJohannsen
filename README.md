@@ -1,16 +1,27 @@
-## Hi there 👋
+# Thorsten Johannsen
 
-<!--
-**ThorstenJohannsen/ThorstenJohannsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior SAP Consultant | Junior ABAP Cloud Developer
 
-Here are some ideas to get you started:
+After many years as a Business Analyst, I deliberately specialized in modern SAP application development with a focus on ABAP Cloud.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Competencies
+
+* ABAP Cloud
+* RAP (RESTful Application Programming Model)
+* CDS Views
+* Object-Oriented ABAP
+* Eclipse / ABAP Development Tools (ADT)
+
+## About this Profile
+
+The repositories on this profile document practical projects created during my SAP education. They demonstrate my work with modern SAP development technologies and my commitment to continuously expanding my technical expertise.
+
+## Certifications
+
+* SAP Application Developer – ABAP Cloud Back-End
+* SAP S/4HANA Integrated Business Processes
+
+## Contact
+
+* LinkedIn: https://www.linkedin.com/in/thorsten-johannsen-1561a7b4/
+
