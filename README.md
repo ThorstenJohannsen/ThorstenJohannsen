@@ -21,7 +21,3 @@ The repositories on this profile showcase practical SAP projects developed durin
 * SAP Application Developer – ABAP Cloud Back-End
 * SAP S/4HANA Integrated Business Processes
 
-## Contact
-
-* LinkedIn: https://www.linkedin.com/in/thorsten-johannsen-1561a7b4/
-
