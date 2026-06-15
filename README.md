@@ -1,20 +1,24 @@
 # Thorsten Johannsen
 
-## Junior SAP Consultant | Junior ABAP Cloud Developer
-
-Business Analyst with more than 15 years of experience, now specialized in modern SAP application development with a focus on ABAP Cloud.
+## Business Process Analyst | Application Developer | SAP ABAP Cloud
+Application Developer and Business Process Analyst with more than 15 years of experience in building database-driven solutions, automating business processes and translating business requirements into software. Today specialized in SAP ABAP Cloud development.
 
 ## Core Competencies
-
-* ABAP Cloud
+* SAP ABAP Cloud Development
 * RAP (RESTful Application Programming Model)
 * CDS Views
+* OData Services
 * Object-Oriented ABAP
-* Eclipse / ABAP Development Tools (ADT)
+* SQL & Database Development
+* VBA Development (Microsoft Access & Excel)
+* Business Process Automation
+
 
 ## About this Profile
+This GitHub profile serves as my development portfolio and documents practical projects in modern SAP application development. The repositories demonstrate how I translate business requirements into technical solutions using SAP ABAP Cloud and related technologies.
 
-The repositories on this profile showcase practical SAP projects developed during my ABAP Cloud education. They demonstrate my experience with RAP, CDS Views and object-oriented ABAP and reflect my commitment to continuously expanding my SAP development skills.
+Building on more than 15 years of experience in business applications, database development and process automation, these projects reflect my transition to SAP ABAP Cloud development and my focus on creating clean, maintainable and business-oriented software solutions.
+
 
 ## Certifications
 
