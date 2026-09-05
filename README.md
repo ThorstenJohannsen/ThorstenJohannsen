@@ -23,5 +23,5 @@ Building on more than 16 years of experience in business applications, database 
 ## Certifications
 
 * SAP Application Developer – ABAP Cloud Back-End
-* SAP S/4HANA Integrated Business Processes
+* SAP Certified - Implementation Consultant - End-to-End Business Processes for SAP Business Suite
 
